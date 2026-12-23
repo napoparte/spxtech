@@ -15,11 +15,11 @@ var TIMEOUT_MS = 8000;
 // ========================================================================
 
 var TEXT = {
-  vi: { title: "Cổng hệ thống HCM1", lead: "Chọn hệ thống bạn cần mở.",
+  vi: { title: "Cổng hệ thống ASM", lead: "Chọn hệ thống bạn cần mở.",
         cmms: "Sự cố, bảo trì, phụ tùng và lịch làm việc", scada: "Giám sát thiết bị và màn hình vận hành",
         busy: "Đang kết nối...", back: "Chọn hệ thống khác", retry: "Thử lại",
         fail: "Không kết nối được. Hãy kiểm tra mạng rồi thử lại, hoặc báo người quản trị. Nếu đang ở trong nhà máy, dùng địa chỉ nội bộ." },
-  en: { title: "HCM1 system portal", lead: "Choose the system you want to open.",
+  en: { title: "ASM system portal", lead: "Choose the system you want to open.",
         cmms: "Incidents, maintenance, spare parts and work schedules", scada: "Equipment monitoring and operation screens",
         busy: "Connecting...", back: "Choose another system", retry: "Try again",
         fail: "Could not connect. Check your network and try again, or tell your administrator. If you are on site, use the internal address." }
