@@ -52,5 +52,6 @@ function alive(base) {
       return;
     }
   }
+  document.body.className = "";
   statusEl.textContent = "Không kết nối được. Kiểm tra mạng, thử lại sau hoặc báo người quản trị. Nếu đang ở trong nhà máy, dùng địa chỉ nội bộ.";
 })();
