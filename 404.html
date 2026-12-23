@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đang chuyển hướng</title>
+<style>:root{color-scheme:light dark}body{font-family:system-ui,sans-serif;text-align:center;margin-top:15vh}a{display:block;margin:12px}</style>
+</head>
+<body>
+<p id="status">Đang kiểm tra kết nối...</p>
+<div id="links"></div>
+<script>
+  var m = location.pathname.match(/^(.*?\/)(cmms|scada)(\/.*)?$/);
+  if (m) {
+    document.body.setAttribute("data-app", m[2]);
+    var s = document.createElement("script");
+    s.src = m[1] + "go.js";
+    document.body.appendChild(s);
+  } else {
+    document.getElementById("status").textContent = "Không tìm thấy trang.";
+  }
+</script>
+</body>
+</html>
