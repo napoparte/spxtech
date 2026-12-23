@@ -3,33 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CMMS</title>
-<style>
-:root{color-scheme:light dark;--bg:#e9eef3;--card:#fff;--ink:#14263b;--sub:#566a80;--line:#cdd8e3;--cm:#c2571a;--sc:#0b7a75}
-@media(prefers-color-scheme:dark){:root{--bg:#0f1b2a;--card:#17273a;--ink:#eaf1f8;--sub:#9db0c4;--line:#2b405a;--cm:#f39a57;--sc:#4cc9bf}}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-content:center;padding:24px;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,sans-serif}
-main{width:min(440px,calc(100vw - 48px))}
-h1{margin:0;font-size:28px;letter-spacing:-.01em}
-.lead,#status{margin:6px 0 24px;color:var(--sub);line-height:1.5}
-a{display:flex;align-items:center;gap:16px;margin-top:12px;padding:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600}
-a:hover,a:focus-visible{border-color:var(--ink);outline:none}
-a svg{flex:none;width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-a span{display:block}a b{display:block;font-size:19px}a small{color:var(--sub);font-weight:400;font-size:13px}
-.cm svg{color:var(--cm)}.sc svg{color:var(--sc)}
-.belt{height:6px;margin:0 0 24px;border-radius:3px;background:repeating-linear-gradient(110deg,var(--sc) 0 14px,transparent 14px 24px)}
-.busy .belt{animation:run .8s linear infinite}
-@keyframes run{to{background-position:25.5px 0}}
-@media(prefers-reduced-motion:reduce){.busy .belt{animation:none}}
-</style>
+<title>SPX Tech</title>
 </head>
-<body class="busy" data-app="cmms">
-<main>
-<div class="belt"></div>
-<h1 id="title">CMMS</h1>
-<p id="status" role="status">Đang kiểm tra kết nối...</p>
-<div id="links"></div>
-</main>
+<body data-app="cmms">
 <script src="../go.js"></script>
 </body>
 </html>
